@@ -62,3 +62,7 @@ Pomodoro/
 - O `style.css` contém o mesmo bloco de regras duas vezes seguidas.
 - Não há contagem de ciclos/pomodoros concluídos nem histórico de sessões.
 - Projeto de estudo: sem testes automatizados.
+
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
